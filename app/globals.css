@@ -1,0 +1,142 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #fbfaf6;
+}
+
+body {
+  font-family: "Nunito", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: #f58a1f;
+  color: #fff;
+}
+
+/* ---------------------------------------------------------------------------
+ * Tablet (≤900px): collapse multi-column grids, reduce side padding & h1.
+ * ------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+  .wz-maxw {
+    padding: 0 28px !important;
+  }
+
+  .wz-grid-3,
+  .wz-grid-2 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .wz-service-card,
+  .wz-pricing-card {
+    transform: none !important;
+  }
+  .wz-pricing-card[data-featured="true"] {
+    transform: none !important;
+  }
+
+  .wz-case-panel {
+    min-height: 0 !important;
+    padding: 36px !important;
+  }
+  .wz-case-copy {
+    padding: 36px !important;
+  }
+
+  .wz-hero-h1 {
+    font-size: 64px !important;
+  }
+  .wz-section-h2 {
+    font-size: 52px !important;
+  }
+  .wz-cta-h2 {
+    font-size: 60px !important;
+  }
+  .wz-testimonial-p {
+    font-size: 28px !important;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Phone (≤640px): single-column nav, smaller type, tighter padding,
+ * hide decorative doodles that would overlap content.
+ * ------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+  .wz-maxw {
+    padding: 0 18px !important;
+  }
+
+  .wz-nav-links {
+    display: none !important;
+  }
+  .wz-nav-cta {
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+  }
+
+  .wz-hero {
+    padding-top: 24px !important;
+    padding-bottom: 72px !important;
+  }
+  .wz-hero-h1 {
+    font-size: 44px !important;
+    line-height: 1.02 !important;
+  }
+  .wz-hero-p {
+    font-size: 17px !important;
+    margin-top: 24px !important;
+  }
+  .wz-hero-ctas {
+    margin-top: 32px !important;
+    gap: 12px !important;
+  }
+  .wz-hero-ctas a {
+    width: 100% !important;
+    justify-content: center !important;
+    padding: 16px 24px !important;
+    font-size: 16px !important;
+  }
+  .wz-hero-stats {
+    margin-top: 56px !important;
+    gap: 24px 32px !important;
+  }
+  .wz-hero-stats > div > div:first-child {
+    font-size: 32px !important;
+  }
+
+  .wz-section {
+    padding-top: 64px !important;
+    padding-bottom: 64px !important;
+  }
+  .wz-section-h2 {
+    font-size: 38px !important;
+  }
+  .wz-cta-h2 {
+    font-size: 44px !important;
+  }
+  .wz-testimonial-p {
+    font-size: 20px !important;
+  }
+
+  .wz-service-card,
+  .wz-pricing-card {
+    padding: 28px 22px !important;
+    box-shadow: 6px 6px 0 #6b1b7e !important;
+  }
+  .wz-pricing-card[data-featured="true"] {
+    box-shadow: 6px 6px 0 #f58a1f !important;
+  }
+
+  .wz-doodle-decorative {
+    display: none !important;
+  }
+
+  .wz-footer {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+}
